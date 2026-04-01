@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kom'la Kaz chez Nehoua — restaurant créole Saint-André</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <header class="navbar" id="navbar">
+    <a href="#" class="navbar__logo">Kom'la Kaz chez Nehoua</a>
+    <a href="tel:+262 262 58 30 48" class="navbar__reserve">Réserver</a>
+    <button class="navbar__burger" id="burgerBtn" aria-label="Ouvrir le menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+    </button>
+  </header>
+
+  <!-- Full-screen nav overlay -->
+  <nav class="nav-overlay" id="navOverlay">
+    <ul class="nav-overlay__links">
+      <li><a href="#intro">Notre histoire</a></li>
+      <li><a href="#plats">La Carte</a></li>
+      <li><a href="#ambiance">Galerie</a></li>
+      <li><a href="#avis">Avis</a></li>
+      <li><a href="#infos">Infos</a></li>
+      <li class="nav-overlay__cta"><a href="tel:+262 262 58 30 48">Réserver</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO — Bold gradient overlay -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweovfi-v7A7BSPCWqTvMmforSv8fkgCtFZ5aFKrbwIGX7MxiXcX_kdV-Do9aP_PJBwnK9eluusZS1ENORd6UUDt-O5adXckW1wx3mVNrEUfIeqONAXh7laV0lwdPO4guv9G8tjE7n4rDoj4=w800-h600-k-no" alt="Kom'la Kaz chez Nehoua — restaurant créole">
+    </div>
+    <div class="hero__gradient"></div>
+    <div class="hero__content">
+      <span class="hero__badge">restaurant créole &middot; Saint-André</span>
+      <h1 class="hero__title"></h1>
+      <p class="hero__subtitle">Restaurant créole authentique — Saveurs de La Réunion</p>
+      <a href="tel:+262 262 58 30 48" class="hero__btn">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Réserver maintenant
+      </a>
+    </div>
+    <div class="hero__trust">
+      <svg width="14" height="14" viewBox="0 0 24 24" fill="#E07A5F" stroke="none"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+      <span>4.5/5 — 450 avis</span>
+    </div>
+  </section>
+
+  <!-- INTRO -->
+  <section class="intro" id="intro">
+    <div class="intro__content">
+      <div class="intro__text-side reveal-left">
+        <span class="intro__label">Notre histoire</span>
+        <p class="intro__text">Bienvenue chez Kom'la Kaz, votre destination incontournable pour déguster les spécialités réunionnaises dans une atmosphère chaleureuse et conviviale. Depuis des années, nous régalons nos clients avec des plats traditionnels préparés avec les meilleurs ingrédients locaux. Découvrez les saveurs authentiques de la gastronomie créole : rougail saucisse, cari de poulet, brèdes, fruits de mer frais et bien d'autres délices. Notre équipe passionnée est prête à vous offrir une expérience culinaire inoubliable au cœur de Saint-André.</p>
+      </div>
+      <div class="intro__image-side reveal-right">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwepZa3BxgxfWeDo_9ELS2ik3hq2svatJbwtjY-XIZ9ndQNlbxEBcYB0QRjFIPdO5KWvTx1WIA3sTuG4FV5BPALXQE_6YZmW8PZrG7UXBbNenkZQBkdLgcBqd4p1jA8wL2mLX5xO36vZjKBA=w800-h600-k-no" alt="À propos de Kom'la Kaz chez Nehoua" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-rule">
+
+  <!-- PLATS — Bold cards -->
+  <section class="plats" id="plats">
+    <div class="plats__header reveal-up">
+      <span class="plats__label">La Carte</span>
+      <h2 class="plats__title">Nos saveurs</h2>
+    </div>
+    <div class="plats__scroll">
+      <div class="plats__track">
+        <div class="plats__card reveal-up">
+          <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerGFiwlcAtKtm7P_98XStTchIeZiKUgNOIaJDZHxd9VQXflxV43Zz1etyk80bmbK0u7mf-i4qGp3mZEa8FPOmdnB3_VgeNTYPKLhJsCzffnT53agzpO3jbaMAPLxLVlkDAUKS-a6Q=w800-h600-k-no" alt="Entrées" loading="lazy">
+          <div class="plats__card-overlay"></div>
+          <span class="plats__card-name">Entrées</span>
+        </div>
+        <div class="plats__card reveal-up">
+          <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerre4dsnr2TSDXNQbzHmPbpr9BbFvIHKWhNMxuI5VAKVBqquKNoYm3Ifh0ZnbBmCeyfajpg7MINw4ukk9gpjMi_0n7gsYJx-rXndq4ZEHPsQS092AX57IuZ1OcTMRLCKbeg_613=w800-h600-k-no" alt="Plats" loading="lazy">
+          <div class="plats__card-overlay"></div>
+          <span class="plats__card-name">Plats</span>
+        </div>
+        <div class="plats__card reveal-up">
+          <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweo8OG7Zo3pz_Q-XWSZ-Hlkpo7UtfWYn-NiUhHkAidKcGbh1m69_9RPcWPVYmoujMJxMq6KPyqwHWzectB_uZcxfUHzMjnV-im68lLXHrqm9K8KA_Vygp7a-y6RXNE_wNbK6rt11PA=w800-h600-k-no" alt="Desserts" loading="lazy">
+          <div class="plats__card-overlay"></div>
+          <span class="plats__card-name">Desserts</span>
+        </div>
+        <div class="plats__card reveal-up">
+          <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweryugFcvFBpZ7f5duRWxcPMxVwhBxkANyDJNytL2jUWkzCvaMVA1_ji-TnBhrQCH0VpdTl_EAxZykKpK7X8CyLwvFbaajpWL5yRNfhna3n-71KQbgDFBwE0kQVfbtQ0eN2IW-EAO5slF7w6=w800-h600-k-no" alt="Boissons" loading="lazy">
+          <div class="plats__card-overlay"></div>
+          <span class="plats__card-name">Boissons</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-rule">
+
+  <!-- AMBIANCE — Gallery -->
+  <section class="ambiance" id="ambiance">
+    <div class="ambiance__header reveal-up">
+      <span class="ambiance__label">Galerie</span>
+    </div>
+    <div class="ambiance__grid">
+      <div class="ambiance__img ambiance__img--large reveal-left">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwep9djBH-rhyJl6S9U3HbT2ccX687T2mbwSNelF3NssSIXPaItf7-5LApcGFI73e-ybcs9XdkU8YhsxoZl7qOJWYwihOWhcuUdlVOT15zji2Fl0NngLxy9ilcoXwLB29uKP27ar7=w800-h600-k-no" alt="Ambiance Kom'la Kaz chez Nehoua" loading="lazy">
+      </div>
+      <div class="ambiance__img reveal-right">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweoYg3iH6RsC0NJP4Bz-q3LqNfISADU7cK8oLN1wfL3AEIYOcHpNV7ghE8E_XlB-im6Y6ZOr14MtltVW0LA4kGUYPLOqmovb3nGpITq8farcoB001cTWAE9NXlk1grgdghFZn-VKLQ=w800-h600-k-no" alt="Intérieur Kom'la Kaz chez Nehoua" loading="lazy">
+      </div>
+      <div class="ambiance__img reveal-left">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerdf6e_uPvoTIS_3rD-uCy64rH1WjSXogYbxQL_H26DEpbC0DoHhiDEUWkV3N30cqWe7tBo6-I2ktG4bW8arl-gkcHy5JJV1fwjpv8MvuB2pSt1PqfUisD6al4ivXbTnckDQ5go=w800-h600-k-no" alt="Cuisine Kom'la Kaz chez Nehoua" loading="lazy">
+      </div>
+      <div class="ambiance__img reveal-right">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerwLR4pig2rc6IZsU-Q91DSUiYkPCyDgQOI4dXZq7086PdUHg9q9rgXFT4aX4U0KSjWeiVOoW4LqZXCUM6i09Ho_k_-0BoVfeSTZ8UWAgVCQpa9K-jLYY9dG2AX7q6vpsEsh-_X=w800-h600-k-no" alt="Terrasse Kom'la Kaz chez Nehoua" loading="lazy">
+      </div>
+      <div class="ambiance__img reveal-left">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAweo6deOttnRu8FJWLYQDp8cM0LQ6YCmYvHtECSCCKWqlXDqec5wo6vawXQRpX84Wm2WJA7aQMKUNsVTrS-kUu4uthx6yeJqhS17TVtEMrL2PuGhmlAgDisC1KDojUtU10MFlFDI=w800-h600-k-no" alt="Détails Kom'la Kaz chez Nehoua" loading="lazy">
+      </div>
+      <div class="ambiance__img ambiance__img--large reveal-right">
+        <img src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwep-u7MjwYVdK2-d5B3rlGYo902vna316T9YApq-5rT5hNryrDjBrIk0_OO3zqUlLgfih3NCGkOKDDiy267Jh2q3Zl-owRbjm-YBVbEbsOoWlSuplItRXkKCMeykDhaIptfURWd2CQ=w800-h600-k-no" alt="Plat Kom'la Kaz chez Nehoua" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-rule">
+
+  <!-- AVIS -->
+  <section class="avis" id="avis">
+    <div class="avis__header reveal-up">
+      <span class="avis__label">Avis clients</span>
+    </div>
+    <div class="avis__cards">
+      <blockquote class="avis__card reveal-left">
+        <p>"Cuisine excellente et accueil chaleureux. Les plats sont préparés avec des produits frais et locaux. Une très belle découverte à Saint-André."</p>
+        <cite>Didier G.</cite>
+      </blockquote>
+      <blockquote class="avis__card reveal-up">
+        <p>"Nous avons passé une soirée mémorable. Le service est impeccable et les saveurs sont au rendez-vous. On reviendra sans hésiter !"</p>
+        <cite>Céline W.</cite>
+      </blockquote>
+      <blockquote class="avis__card reveal-right">
+        <p>"Cadre agréable et portions généreuses. Le rapport qualité-prix est vraiment bon. Je recommande vivement Kom'la Kaz chez Nehoua à tous les amateurs de bonne cuisine."</p>
+        <cite>David M.</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <hr class="section-rule">
+
+  <!-- INFOS -->
+  <section class="infos" id="infos">
+    <div class="infos__grid">
+      <div class="infos__horaires reveal-left">
+        <span class="infos__label">Horaires</span>
+        <table class="infos__table">
+          <tbody>
+            <tr data-day="1"><td>Lundi</td><td>11:00–14:00, 18:00–21:00</td></tr>
+            <tr data-day="2"><td>Mardi</td><td>11:00–14:00, 18:00–21:00</td></tr>
+            <tr data-day="3"><td>Mercredi</td><td>11:00–14:00, 18:00–21:00</td></tr>
+            <tr data-day="4"><td>Jeudi</td><td>11:00–14:00, 18:00–21:00</td></tr>
+            <tr data-day="5"><td>Vendredi</td><td>11:00–14:00, 18:00–21:30</td></tr>
+            <tr data-day="6"><td>Samedi</td><td>11:00–14:00, 18:00–21:30</td></tr>
+            <tr data-day="0"><td>Dimanche</td><td>Fermé</td></tr>
+          </tbody>
+        </table>
+        <p class="infos__address">189 Rue Roger Payet, 97440 Saint-André</p>
+      </div>
+      <div class="infos__map reveal-right">
+        <iframe src="https://www.google.com/maps/embed/v1/place?key=AIzaSyBFw0Qbyq9zTFTd-tUY6dZWTgaQzuU17R8&q=-20.9624089,55.6475353&zoom=15" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localisation de Kom'la Kaz chez Nehoua"></iframe>
+      </div>
+    </div>
+    <div class="infos__actions">
+      <a href="tel:+262 262 58 30 48" class="infos__link">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        Appeler <span class="infos__link-arrow">&rarr;</span>
+      </a>
+      <a href="https://wa.me/262262583048" class="infos__link" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+        WhatsApp <span class="infos__link-arrow">&rarr;</span>
+      </a>
+      <a href="https://www.google.com/maps/dir/?api=1&destination=-20.9624089,55.6475353" class="infos__link" target="_blank" rel="noopener">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Y aller <span class="infos__link-arrow">&rarr;</span>
+      </a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <hr class="footer__rule">
+    <div class="footer__inner">
+      <span class="footer__name">Kom'la Kaz chez Nehoua</span>
+      <span class="footer__address">189 Rue Roger Payet, 97440 Saint-André</span>
+      <span class="footer__credit">Site par <a href="https://lynopi.com" target="_blank" rel="noopener">Lynopi</a></span>
+    </div>
+  </footer>
+
+  <!-- STICKY MOBILE CTA -->
+  <div class="mobile-cta" id="mobileCta">
+    <a href="tel:+262 262 58 30 48" class="mobile-cta__btn mobile-cta__btn--call">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      <span>Appeler</span>
+    </a>
+    <a href="https://wa.me/262262583048" class="mobile-cta__btn mobile-cta__btn--wa" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413z"/></svg>
+      <span>WhatsApp</span>
+    </a>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=-20.9624089,55.6475353" class="mobile-cta__btn mobile-cta__btn--map" target="_blank" rel="noopener">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>Y aller</span>
+    </a>
+  </div>
+
+  <script>
+    (function() {
+      'use strict';
+      var burger = document.getElementById('burgerBtn');
+      var overlay = document.getElementById('navOverlay');
+      var overlayLinks = overlay.querySelectorAll('a');
+      burger.addEventListener('click', function() {
+        var isOpen = overlay.classList.toggle('is-open');
+        burger.classList.toggle('is-open');
+        burger.setAttribute('aria-expanded', isOpen);
+        document.body.classList.toggle('menu-open', isOpen);
+      });
+      overlayLinks.forEach(function(link) {
+        link.addEventListener('click', function() {
+          overlay.classList.remove('is-open');
+          burger.classList.remove('is-open');
+          burger.setAttribute('aria-expanded', 'false');
+          document.body.classList.remove('menu-open');
+        });
+      });
+      var navbar = document.getElementById('navbar');
+      var lastScroll = 0;
+      window.addEventListener('scroll', function() {
+        var s = window.pageYOffset;
+        navbar.classList.toggle('is-scrolled', s > 80);
+        if (s > 300) navbar.classList.toggle('is-hidden', s > lastScroll);
+        lastScroll = s;
+      }, { passive: true });
+      var today = new Date().getDay();
+      document.querySelectorAll('.infos__table tr[data-day]').forEach(function(row) {
+        if (parseInt(row.getAttribute('data-day')) === today) row.classList.add('is-today');
+      });
+      var prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var reveals = document.querySelectorAll('.reveal-left, .reveal-right, .reveal-up');
+      if (!prefersReduced && 'IntersectionObserver' in window) {
+        var obs = new IntersectionObserver(function(entries) {
+          entries.forEach(function(e) { if (e.isIntersecting) { e.target.classList.add('is-visible'); obs.unobserve(e.target); } });
+        }, { threshold: 0.1, rootMargin: '0px 0px -80px 0px' });
+        reveals.forEach(function(el) { obs.observe(el); });
+      } else {
+        reveals.forEach(function(el) { el.classList.add('is-visible'); });
+      }
+      var heroImg = document.querySelector('.hero__bg img');
+      if (heroImg && !prefersReduced) {
+        window.addEventListener('scroll', function() {
+          var y = window.pageYOffset;
+          if (y < window.innerHeight * 1.5) heroImg.style.transform = 'scale(1.05) translateY(' + (y * 0.12) + 'px)';
+        }, { passive: true });
+      }
+      document.querySelectorAll('a[href^="#"]').forEach(function(a) {
+        a.addEventListener('click', function(e) {
+          var id = this.getAttribute('href'); if (id === '#') return;
+          var t = document.querySelector(id); if (t) { e.preventDefault(); window.scrollTo({ top: t.getBoundingClientRect().top + window.pageYOffset - 100, behavior: 'smooth' }); }
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
